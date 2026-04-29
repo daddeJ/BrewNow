@@ -81,6 +81,20 @@ Planned solution structure:
 - BrewNow.Infrastructure
 - BrewNow.Tests
 
+## Developer Task Scripts
+
+Git workflow helper scripts are available in:
+- task/git/
+
+Start with:
+- task/git/README.md
+
+Included scripts:
+- task/git/01-initialize-and-check.ps1
+- task/git/02-stage-commit-push.ps1
+- task/git/03-create-feature-branch.ps1
+- task/git/04-sync-with-main.ps1
+
 ## Getting Started
 
 Because the codebase is currently in planning stage, there is no runnable application yet. Use these steps to prepare your environment for implementation.
